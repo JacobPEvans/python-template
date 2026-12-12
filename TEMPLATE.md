@@ -36,7 +36,7 @@ git mv src/hello_world src/<your_package_name>
 
 ## 4. CI workflows (`.github/workflows/`)
 
-- `tests.yml` references `dryvist/python-template` in the Codecov `slug:` —
+- `tests.yml` references `JacobPEvans/python-template` in the Codecov `slug:` —
   replace with `<your-org>/<your-repo>`
 - Confirm the Python `matrix` in `tests.yml` matches the versions you want
   to support; the lint, type, security and test checks run in the org
