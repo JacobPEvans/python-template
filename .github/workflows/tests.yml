@@ -48,4 +48,4 @@ jobs:
       if: matrix.python-version == '3.12'
       with:
         token: ${{ secrets.CODECOV_TOKEN }}
-        slug: dryvist/python-template
+        slug: JacobPEvans/python-template

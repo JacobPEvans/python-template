@@ -179,9 +179,9 @@ pre-commit run --all-files
 > Part of a [larger ecosystem of ~40 repos](https://docs.jacobpevans.com) —
 > see how it all fits together.
 
-[code-quality-badge]: https://github.com/dryvist/python-template/actions/workflows/ci-gate.yml/badge.svg
-[code-quality-link]: https://github.com/dryvist/python-template/actions/workflows/ci-gate.yml
-[python-tests-badge]: https://github.com/dryvist/python-template/actions/workflows/tests.yml/badge.svg
-[python-tests-link]: https://github.com/dryvist/python-template/actions/workflows/tests.yml
-[code-coverage-badge]: https://codecov.io/github/dryvist/python-template/graph/badge.svg?token=IFMKOLPQE9
-[code-coverage-link]: https://codecov.io/github/dryvist/python-template
+[code-quality-badge]: https://github.com/JacobPEvans/python-template/actions/workflows/ci-gate.yml/badge.svg
+[code-quality-link]: https://github.com/JacobPEvans/python-template/actions/workflows/ci-gate.yml
+[python-tests-badge]: https://github.com/JacobPEvans/python-template/actions/workflows/tests.yml/badge.svg
+[python-tests-link]: https://github.com/JacobPEvans/python-template/actions/workflows/tests.yml
+[code-coverage-badge]: https://codecov.io/github/JacobPEvans/python-template/graph/badge.svg?token=IFMKOLPQE9
+[code-coverage-link]: https://codecov.io/github/JacobPEvans/python-template
