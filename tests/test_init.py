@@ -5,6 +5,8 @@ Created: July 13, 2025
 """
 
 import importlib
+import tomllib
+from importlib import metadata
 from pathlib import Path
 from unittest.mock import patch
 
@@ -54,6 +56,22 @@ class TestPackageMetadata:
     def test_version(self) -> None:
         """Test package version is defined."""
         assert hello_world.__version__ == "0.1.0"
+
+    @pytest.mark.unit
+    def test_version_matches_pyproject(self) -> None:
+        """Test __version__ matches the version declared in pyproject.toml."""
+        with (Path(__file__).parents[1] / "pyproject.toml").open("rb") as handle:
+            pyproject = tomllib.load(handle)
+        assert hello_world.__version__ == pyproject["project"]["version"]
+
+    @pytest.mark.unit
+    def test_version_fallback_when_not_installed(self) -> None:
+        """Test __version__ is '0.0.0' when the distribution is not installed."""
+        with patch.object(metadata, "packages_distributions", return_value={}):
+            importlib.reload(hello_world)
+            assert hello_world.__version__ == "0.0.0"
+        # Reload again so the installed version is restored for other tests
+        importlib.reload(hello_world)
 
     @pytest.mark.unit
     def test_author(self) -> None:

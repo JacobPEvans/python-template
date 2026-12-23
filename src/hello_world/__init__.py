@@ -9,6 +9,7 @@ Created: July 12, 2025
 from __future__ import annotations
 
 import logging.config
+from importlib import metadata
 from pathlib import Path
 
 from hello_world.exceptions import (
@@ -38,7 +39,13 @@ _config_path = Path(__file__).parent / "logging.conf"
 if _config_path.exists():
     logging.config.fileConfig(_config_path)
 
-__version__ = "0.1.0"
+try:
+    _dist_name = metadata.packages_distributions()[__name__][0]
+except KeyError:
+    __version__ = "0.0.0"
+else:
+    __version__ = metadata.version(_dist_name)
+
 __author__ = "JacobPEvans"
 __email__ = "20714140+JacobPEvans@users.noreply.github.com"
 
