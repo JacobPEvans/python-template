@@ -152,7 +152,7 @@ pytest --cov=src/hello_world --cov-report=html
 
 Two GitHub Actions workflows guard quality, mirrored locally by pre-commit:
 
-- **`tests.yml`** — runs pytest with coverage across Python 3.11–3.13.
+- **`tests.yml`** — runs pytest with coverage across Python 3.11–3.14.
 - **`ci-gate.yml`** — calls the org CI gate with `profile: python`, which runs
   the Python CI and Python Security jobs and reports one `Merge Gate` status.
 
