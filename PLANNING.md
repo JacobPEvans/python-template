@@ -18,7 +18,7 @@
    - **Purpose**: Run pytest with coverage across Python versions
    - **Name**: "Tests"
    - **Triggers**: push to main/develop, PRs to main
-   - **Matrix**: Python 3.11, 3.12, 3.13
+   - **Matrix**: Python 3.11, 3.12, 3.13, 3.14
    - **Steps**: checkout → setup Python → install deps → run pytest with coverage → upload coverage (Python 3.12 only)
    - **Behavior**: Fail fast if tests fail
 

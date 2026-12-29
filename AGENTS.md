@@ -37,4 +37,4 @@ tests/              # pytest suite (mirrors src/)
 ## CI Workflows
 
 - `ci-gate.yml` — org gate (`profile: python`): pre-commit lint/format/type, Python CI test matrix, pip-audit
-- `tests.yml` — Tests across Python 3.11/3.12/3.13 with Codecov upload
+- `tests.yml` — Tests across Python 3.11/3.12/3.13/3.14 with Codecov upload
